@@ -1,7 +1,7 @@
 # Jornada-Python
 Exercícios, desafios e projetos desenvolvidos durante minha jornada de aprendizado em Python no curso técnico.
 
-# 🐍 Minha Jornada com Python
+## 🐍 Minha Jornada com Python
 
 Repositório dedicado aos meus estudos e à minha evolução na linguagem Python durante o curso técnico.
 
